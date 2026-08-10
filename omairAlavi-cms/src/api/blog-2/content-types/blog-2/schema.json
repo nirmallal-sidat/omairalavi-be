@@ -1,0 +1,67 @@
+{
+  "kind": "collectionType",
+  "collectionName": "blog2s",
+  "info": {
+    "singularName": "blog-2",
+    "pluralName": "blog-2s",
+    "displayName": "Blog 2"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "published_date": {
+      "type": "datetime"
+    },
+    "views": {
+      "type": "integer",
+      "default": 0
+    },
+    "review_heading": {
+      "type": "string"
+    },
+    "review_desc_title": {
+      "type": "string"
+    },
+    "custom_author": {
+      "type": "string"
+    },
+    "positive_count": {
+      "type": "string"
+    },
+    "negative_count": {
+      "type": "string"
+    },
+    "review_total": {
+      "type": "string"
+    },
+    "enclosure": {
+      "type": "string"
+    },
+    "is_featured": {
+      "type": "boolean"
+    },
+    "istrending": {
+      "type": "boolean"
+    },
+    "author": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::author.author"
+    },
+    "categories": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::category.category"
+    }
+  }
+}
