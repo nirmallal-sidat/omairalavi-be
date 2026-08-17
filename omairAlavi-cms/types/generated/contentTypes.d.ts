@@ -556,6 +556,7 @@ export interface ApiBlog2Blog2 extends Struct.CollectionTypeSchema {
       Schema.Attribute.Private;
     custom_author: Schema.Attribute.String;
     enclosure: Schema.Attribute.String;
+    image: Schema.Attribute.Media<'images'>;
     is_featured: Schema.Attribute.Boolean;
     istrending: Schema.Attribute.Boolean;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
